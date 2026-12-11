@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /estrategia.html
+Sitemap: https://justinmate0.github.io/interact2hack-campana/sitemap.xml

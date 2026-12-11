@@ -1,0 +1,13 @@
+:root{--bg:#050307;--ink:#0B0612;--p:#A46CFB;--l:#5CF000;--w:#fff;--m:#d6d0e0}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--w);font:400 17px/1.65 'Segoe UI',system-ui,sans-serif}
+a{color:var(--l)}header,main,footer{max-width:900px;margin:0 auto;padding:24px}
+nav a{margin-right:16px;color:var(--m)}h1{font:900 clamp(40px,8vw,72px)/.95 Impact,'Arial Narrow',sans-serif;text-transform:uppercase;margin:.3em 0}
+h1::after{content:'';display:block;width:96px;height:8px;margin-top:16px;background:var(--l)}
+h2{font:900 30px/1 Impact,'Arial Narrow',sans-serif;text-transform:uppercase;color:var(--p)}
+.resp{font-size:20px;border-left:5px solid var(--l);padding:12px 16px;background:rgba(164,108,251,.12)}
+.card{border:1px solid rgba(255,255,255,.2);padding:20px;margin:16px 0;background:rgba(255,255,255,.03)}
+.btn{display:inline-block;background:var(--l);color:var(--ink);font-weight:700;padding:14px 24px;text-decoration:none;border:0;font-size:17px;cursor:pointer}
+.btn:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--p);outline-offset:3px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+label{display:block;margin:12px 0 4px}input[type=text],input[type=email]{width:100%;padding:12px;font-size:17px;background:#fff;color:#000;border:2px solid var(--p)}
+footer{border-top:1px solid rgba(255,255,255,.2);color:var(--m);font-size:14px}.step{color:var(--m);font-size:14px;text-transform:uppercase;letter-spacing:.1em}

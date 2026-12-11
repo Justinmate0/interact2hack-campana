@@ -1,0 +1,13 @@
+# Interact2Hack 2027 (ejercicio académico, no oficial)
+
+> Hackathon presencial de 32 horas, del 19 al 21 de febrero de 2027, campus de Cumbayá, USFQ. Organizan la carrera de Diseño de Medios Interactivos de la USFQ y NESTLab.
+
+- [index.html](https://justinmate0.github.io/interact2hack-campana/index.html)
+- [sofia-atraccion.html](https://justinmate0.github.io/interact2hack-campana/sofia-atraccion.html)
+- [sofia-interes.html](https://justinmate0.github.io/interact2hack-campana/sofia-interes.html)
+- [sofia-decision.html](https://justinmate0.github.io/interact2hack-campana/sofia-decision.html)
+- [sofia-accion.html](https://justinmate0.github.io/interact2hack-campana/sofia-accion.html)
+- [mateo-atraccion.html](https://justinmate0.github.io/interact2hack-campana/mateo-atraccion.html)
+- [mateo-interes.html](https://justinmate0.github.io/interact2hack-campana/mateo-interes.html)
+- [mateo-decision.html](https://justinmate0.github.io/interact2hack-campana/mateo-decision.html)
+- [mateo-accion.html](https://justinmate0.github.io/interact2hack-campana/mateo-accion.html)

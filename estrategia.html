@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Estrategia de campaña · Interact2Hack 2027</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Sora:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --black:#050307;--ink:#0B0612;--purple:#A46CFB;--purple-deep:#5B2BB5;
+  --lime:#5CF000;--white:#FFFFFF;--muted:rgba(255,255,255,.64);
+  --faint:rgba(255,255,255,.14);--hair:rgba(255,255,255,.09);
+  --display:'Big Shoulders Display','Arial Narrow',sans-serif;
+  --body:'Sora','Segoe UI',sans-serif;
+  --ease:cubic-bezier(.16,1,.3,1)
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--black);color:var(--white);font:400 16px/1.65 var(--body);-webkit-font-smoothing:antialiased}
+::selection{background:var(--purple);color:var(--ink)}
+a{color:var(--white);text-decoration-color:var(--lime);text-underline-offset:3px}
+nav{
+  position:fixed;left:0;top:0;bottom:0;width:248px;z-index:10;
+  display:flex;flex-direction:column;gap:6px;padding:28px 24px;
+  overflow-y:auto;border-right:1px solid var(--hair);background:var(--black)
+}
+nav a{
+  display:flex;align-items:center;gap:10px;min-height:38px;
+  color:var(--muted);text-decoration:none;font-size:13px;
+  border-bottom:1px solid var(--hair);transition:color .2s
+}
+nav a::before{content:'◆';font-size:8px;color:var(--purple-deep)}
+nav a:hover,nav a:focus-visible{color:var(--lime);outline:none}
+header,section{max-width:1120px;margin-left:248px;padding:72px 48px}
+header{min-height:72vh;display:flex;flex-direction:column;justify-content:center;
+  position:relative;overflow:hidden;border-bottom:1px solid var(--hair)}
+header::before{content:'';position:absolute;width:620px;height:620px;right:-220px;top:-180px;
+  background:radial-gradient(circle,rgba(164,108,251,.48),rgba(164,108,251,.08) 42%,transparent 68%);
+  filter:blur(8px);pointer-events:none}
+h1{position:relative;font:900 clamp(58px,8vw,112px)/.82 var(--display);
+  text-transform:uppercase;letter-spacing:.005em;margin:0 0 28px;max-width:700px}
+h1::after{content:'';display:block;width:112px;height:8px;margin-top:24px;background:var(--lime)}
+h2{font:900 clamp(42px,5vw,68px)/.92 var(--display);text-transform:uppercase;
+  margin:0 0 22px;letter-spacing:.005em}
+section{position:relative;border-bottom:1px solid var(--hair)}
+section::before{position:absolute;right:48px;top:72px;color:var(--purple-deep);
+  font:900 62px/.9 var(--display);letter-spacing:.02em}
+#personas::before{content:'01'}
+#journey::before{content:'02'}
+#keywords::before{content:'03'}
+#kpis::before{content:'04'}
+h3{font:900 28px/1 var(--display);text-transform:uppercase;margin:44px 0 18px;letter-spacing:.01em}
+p{max-width:72ch;color:var(--muted)}
+.lead{font-size:18px;color:var(--white);max-width:730px}
+.cal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding:0;margin:28px 0 0;list-style:none}
+.cal li{border:1px solid var(--faint);border-left:5px solid var(--purple);padding:16px 18px;background:rgba(164,108,251,.05)}
+.cal li:last-child{border-left-color:var(--lime)}
+.cal b{display:block;font:900 26px/1 var(--display);text-transform:uppercase;margin-bottom:6px}
+.src{font-size:12px;color:var(--muted)}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:28px}
+.card{border:1px solid var(--faint);padding:24px;background:rgba(255,255,255,.025)}
+.card h3{margin-top:0;color:var(--lime)}
+.card dt{margin-top:16px;color:var(--purple);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.12em}
+.card dd{margin:4px 0 0}
+blockquote{margin:14px 0;padding:14px 16px;border-left:5px solid var(--lime);
+  background:rgba(164,108,251,.12);font:900 23px/1.12 var(--display);text-transform:uppercase}
+.w{overflow-x:auto;border:1px solid var(--faint);background:rgba(255,255,255,.018);margin:18px 0}
+table{border-collapse:collapse;width:100%;min-width:760px;font-size:13px}
+th,td{padding:12px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--hair)}
+th{background:var(--purple);color:var(--ink);font-size:11px;letter-spacing:.12em;text-transform:uppercase}
+td:first-child{font-weight:600}
+tbody tr:hover{background:rgba(164,108,251,.06)}
+details{border:1px solid var(--faint);padding:12px 16px;margin:18px 0;background:rgba(255,255,255,.025)}
+summary{cursor:pointer;font-weight:600;color:var(--lime)}
+summary:focus-visible{outline:2px solid var(--lime);outline-offset:4px}
+.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:20px 0}
+.evidence{border:1px solid var(--faint);background:rgba(255,255,255,.025)}
+.evidence img{width:100%;height:220px;object-fit:cover;border-bottom:1px solid var(--hair)}
+.evidence p{margin:0;padding:12px 14px;font-size:12px;color:var(--muted)}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:20px 0}
+.stat{border:1px solid var(--faint);padding:18px}
+.stat b{display:block;font:900 42px/.9 var(--display);color:var(--lime)}
+.stat span{display:block;margin-top:8px;font-size:12px;color:var(--muted)}
+@media(max-width:1100px){
+  nav{position:sticky;width:auto;bottom:auto;top:0;flex-direction:row;align-items:center;
+    height:auto;padding:10px 16px;border-right:0;border-bottom:1px solid var(--hair);overflow-x:auto}
+  nav a{white-space:nowrap;border:0;min-height:32px;padding:0 8px}
+  header,section{margin-left:0}
+  header,section{padding:56px 24px}
+  section::before{right:24px;top:56px}
+}
+@media(max-width:720px){
+  html{scroll-padding-top:64px}
+  header,section{padding:44px 16px}
+  h1{font-size:clamp(52px,18vw,82px)}
+  h2{font-size:44px}
+  section::before{display:none}
+  .cal,.cols{grid-template-columns:1fr}
+  .card{padding:18px}
+  .gallery,.stats{grid-template-columns:1fr}
+  .evidence img{height:auto}
+  table{min-width:680px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav aria-label="Secciones">
+<a href="#personas">1. Buyer persona</a><a href="#journey">2. Customer journey</a><a href="#keywords">3. Keywords y temas</a><a href="#kpis">4. KPIs</a>
+</nav>
+
+<header>
+<h1>Estrategia de la campaña Interact2Hack 2027</h1>
+<p class="src">Integrantes: Justin Peñafiel y Geovana Montenegro · USFQ · Ejercicio académico, no es el sitio oficial de Interact2Hack.</p>
+<p class="lead">Avance del proyecto final. Aquí está a quién le hablamos, qué le decimos en cada momento, con qué palabras nos busca y cómo vamos a medir si funcionó. Todo esto guía el sitio, su optimización para buscadores y asistentes de IA, y la configuración del CRM en Brevo.</p>
+<p>Interact2Hack es el hackathon de 32 horas que organizan la carrera de Diseño de Medios Interactivos de la USFQ y NESTLab. La tercera edición es del 19 al 21 de febrero de 2027 en el campus de Cumbayá.</p>
+<ul class="cal">
+<li><b>5 al 20 de enero</b>Early bird</li>
+<li><b>Desde el 21 de enero</b>Inscripción general</li>
+<li><b>19 al 21 de febrero</b>Evento</li>
+</ul>
+<p class="src">Fuentes citadas: [Enunciado] corresponde al documento del avance; [E1], [E2] y [E3] son las entrevistas aportadas; [2026] es el reporte de impacto; [2027] es la presentación para auspiciantes.</p>
+</header>
+
+<section id="personas">
+<h2>1. Buyer persona</h2>
+<p>Definí dos perfiles con motivaciones y canales diferentes a partir de tres entrevistas documentadas. Valeria no tiene ficha propia porque busca un evento remoto y Interact2Hack 2027 es presencial; sus objeciones sobre cansancio y propiedad intelectual sí informan las preguntas frecuentes.</p>
+<div class="stats">
+<div class="stat"><b>247</b><span>participantes en 2026</span></div>
+<div class="stat"><b>55</b><span>soluciones creadas</span></div>
+<div class="stat"><b>82 %</b><span>buscaban trabajo tecnológico</span></div>
+<div class="stat"><b>91 %</b><span>sentimiento positivo</span></div>
+</div>
+<div class="cols">
+<article class="card">
+<h3>Sofía Andrade, la que ya sabe programar</h3>
+<dl>
+<dt>Identidad</dt><dd>20 años, Quito. Ilustración generada por IA, sin fotos de personas reales.</dd>
+<dt>Contexto</dt><dd>Estudiante de Ingeniería en Sistemas / Desarrollo de Software en una universidad de Quito. Ya fue a dos hackathons el año pasado. [E1]</dd>
+<dt>Objetivos</dt><dd>Entrevistas para pasantías, empleo y aprendizaje técnico bajo presión. Un buen proyecto en GitHub le importa más que el premio. [E1]</dd>
+<dt>Frustraciones y objeciones</dt><dd>Que caiga en semana de parciales y que pidan equipo armado cuando no tiene con quién ir. [E1]</dd>
+<dt>Canales</dt><dd>Discord de programación, comunidades estudiantiles (GDG, clubes), LinkedIn e Instagram de tech local. Usa IA para planear su arquitectura. [E1]</dd>
+<dt>Preguntas antes de decidir</dt><dd>¿Qué tecnologías usan los retos? ¿Contrata juniors la empresa organizadora? ¿Puedo ir sin equipo?</dd>
+<dt>Frase</dt><dd><blockquote>«Un buen proyecto en mi GitHub vale más que el premio en efectivo.»</blockquote></dd>
+<dt>Propuesta de valor</dt><dd>32 horas para construir retos reales de IA y tecnología, conocer mentores de empresa y llegar con un equipo aún si no encontró compañeros previamente. Mensaje: «Llega solo; aquí puedes encontrar tu equipo».</dd>
+<dt>Evidencia</dt><dd>[E1]: motivación, objeciones y canales. [Enunciado]: formato de 32 horas.</dd>
+</dl>
+</article>
+<article class="card">
+<h3>Mateo Salazar, el que cree que no encaja</h3>
+<dl>
+<dt>Identidad</dt><dd>23 años, Quito. Ilustración generada por IA.</dd>
+<dt>Contexto</dt><dd>Recién graduado en Diseño UX/UI y Marketing Digital. Nunca ha ido a un hackathon. [E2]</dd>
+<dt>Objetivos</dt><dd>Contactos con desarrolladores para proyectos freelance y un caso de estudio real y validado para su portafolio. [E2]</dd>
+<dt>Frustraciones y objeciones</dt><dd>Cree que es un evento solo para programadores y teme ser una carga si no sabe programar. [E2]</dd>
+<dt>Canales</dt><dd>TikTok, Instagram (anuncios y creadores de carrera), correos de la bolsa de empleo de su universidad y newsletters de diseño. [E2]</dd>
+<dt>Preguntas antes de decidir</dt><dd>¿Cuál es mi rol en un equipo de desarrolladores? ¿Buscan diseñadores? ¿Hay mentores que ayuden a armar equipos?</dd>
+<dt>Frase</dt><dd><blockquote>«Siento que voy a ser una carga si no sé programar ni una línea de código.»</blockquote></dd>
+<dt>Propuesta de valor</dt><dd>Un lugar explícito para perfiles de diseño, negocio y pitch, con equipos multidisciplinarios y mentoría. Mensaje: «Tu rol vale desde la primera hora hasta el pitch».</dd>
+<dt>Evidencia</dt><dd>[E2]: motivación, objeción y canales. [E3] confirma el interés por mentoría y por claridad sobre reglas.</dd>
+</dl>
+</article>
+</div>
+<details><summary>Entrevistas documentadas (3 nombres ficticios)</summary>
+<p><b>E1 · Sofía, 20 años:</b> estudiante de Ingeniería en Sistemas / Desarrollo de Software. Participó en dos hackathons anteriores. Busca retos con IA generativa, cloud, entrevistas y pasantías; teme los exámenes parciales y llegar sin equipo. Se informa por Discord, GDG, clubes, LinkedIn e Instagram. [Entrevista aportada por el grupo.]</p>
+<p><b>E2 · Mateo, 23 años:</b> recién graduado de Diseño UX/UI y Marketing Digital. Nunca participó. Cree que el evento es solo para programadores y teme ser una carga. Busca equipos multidisciplinarios, mentoría, contactos freelance y un caso de estudio; se informa por TikTok, Instagram, la bolsa de empleo y newsletters de diseño.</p>
+<p><b>E3 · Valeria, 27 años:</b> analista de datos que busca pasar a IA. Participó en modalidad virtual y solo considera eventos remotos o de un fin de semana por su trabajo de tiempo completo. Quiere mentoría técnica, impacto real y reglas claras sobre propiedad intelectual; se informa por LinkedIn, Devpost, Kaggle y Slack.</p>
+<p class="src">Nota de investigación: los nombres son ficticios y no representan fotografías ni datos reales de las personas entrevistadas. Esta transcripción conserva sus respuestas para sustentar las hipótesis de segmento.</p>
+</details>
+</section>
+
+<section id="journey">
+<h2>2. Customer journey</h2>
+<p>Un mapa por persona sobre las seis fases reales de la campaña. K1 a K6 son los KPIs de la sección 4. Las páginas P1 a P8 están en el mapa de contenido de la sección 3.</p>
+
+<h3>Sofía</h3>
+<div class="w"><table>
+<tr><th>Fase</th><th>Piensa, siente y hace</th><th>Canal y mensaje</th><th>Página</th><th>Acción en el CRM</th><th>KPI</th></tr>
+<tr><td>Expectativa<br><span class="src">dic a 4 ene</span></td><td>Se pregunta si habrá retos de IA o cloud y si cae en parciales. Sigue cuentas de tech local.</td><td>Discord, clubes y Instagram tech. «Ya hay fecha: 19 al 21 de febrero, 32 horas, en Cumbayá.»</td><td>Atracción, P1</td><td>Lista «Interesados» con un formulario de aviso.</td><td>K1, K4</td></tr>
+<tr><td>Early bird<br><span class="src">5 a 20 ene</span></td><td>Evalúa si vale su fin de semana. Revisa retos y le pregunta a una IA cómo planearía el proyecto.</td><td>LinkedIn y correo. Retos con IA y cloud, empresas aliadas, equipo para quien llega solo.</td><td>Interés, P4 y P6</td><td>Etapa «Considerando». Correo 1 con retos y aliados.</td><td>K1, K2</td></tr>
+<tr><td>Inscripción general<br><span class="src">desde 21 ene</span></td><td>Decide y se inscribe si el formulario es corto.</td><td>Correo y Discord. Cupos, fecha límite y un formulario sin vueltas.</td><td>Acción, P7</td><td>Etapa «Inscrita». Correo de confirmación.</td><td>K2, K3</td></tr>
+<tr><td>Previo al evento<br><span class="src">semana del 19 feb</span></td><td>Confirma si ya tiene equipo y qué llevar.</td><td>Correo e Instagram. Checklist, retos, cómo conectar con equipo.</td><td>Decisión, P6</td><td>Secuencia previa. Etiqueta «con equipo» o «busca equipo».</td><td>K3, K5</td></tr>
+<tr><td>Evento<br><span class="src">19 a 21 feb</span></td><td>Siente presión y quiere entregar un prototipo que pueda mostrar.</td><td>Instagram en vivo y mentores. Contenido de avance y soporte.</td><td>Acción, P8</td><td>Etapa «Asistió».</td><td>K5</td></tr>
+<tr><td>Después<br><span class="src">desde 22 feb</span></td><td>Sube el proyecto a GitHub y busca entrevistas.</td><td>Correo y LinkedIn. Galería de proyectos y contacto con empresas.</td><td>Interés, P3</td><td>Lista «Alumni 2027». Correo de gracias, encuesta y aviso de 2028.</td><td>K6</td></tr>
+</table></div>
+
+<h3>Mateo</h3>
+<div class="w"><table>
+<tr><th>Fase</th><th>Piensa, siente y hace</th><th>Canal y mensaje</th><th>Página</th><th>Acción en el CRM</th><th>KPI</th></tr>
+<tr><td>Expectativa<br><span class="src">dic a 4 ene</span></td><td>Ve el evento y asume que es para programadores.</td><td>TikTok e Instagram. Video corto: «Un hackathon también necesita quien diseñe y quien presente».</td><td>Atracción, P2</td><td>Lista «Interesados» por formulario de aviso.</td><td>K1, K4</td></tr>
+<tr><td>Early bird<br><span class="src">5 a 20 ene</span></td><td>Duda. Busca si hay perfiles como el suyo y le pregunta a una IA cuál sería su rol.</td><td>Instagram, bolsa de empleo y newsletters de diseño. Testimonios de diseñadores y equipos mixtos.</td><td>Decisión, P5</td><td>Etapa «Considerando». Correo 1: «Tu rol en un equipo».</td><td>K1, K2</td></tr>
+<tr><td>Inscripción general<br><span class="src">desde 21 ene</span></td><td>Se inscribe cuando la objeción de «no sé programar» queda resuelta.</td><td>Correo e Instagram. «No necesitas programar» y mentores para armar equipo.</td><td>Acción, P7</td><td>Etapa «Inscrito». Etiqueta de perfil «diseño/negocio».</td><td>K2, K3</td></tr>
+<tr><td>Previo al evento<br><span class="src">semana del 19 feb</span></td><td>Siente nervios por ser nuevo.</td><td>Correo. Guía de primera vez, cómo se arman equipos, qué se espera en el pitch.</td><td>Decisión, P6</td><td>Secuencia previa para primerizos.</td><td>K3, K5</td></tr>
+<tr><td>Evento<br><span class="src">19 a 21 feb</span></td><td>Busca equipo, aporta desde la primera hora y prepara el pitch.</td><td>Mentores y Instagram. Puntos de encuentro para formar equipo.</td><td>Acción, P8</td><td>Etapa «Asistió».</td><td>K5</td></tr>
+<tr><td>Después<br><span class="src">desde 22 feb</span></td><td>Arma su caso de estudio y contacta desarrolladores.</td><td>Correo e Instagram. Galería, guía para documentar el caso y comunidad de contactos.</td><td>Interés, P3</td><td>Lista «Alumni 2027». Correo con encuesta y aviso de 2028.</td><td>K6</td></tr>
+</table></div>
+</section>
+
+<section id="keywords">
+<h2>3. Keywords, preguntas y temas</h2>
+<p>Términos semilla: <i>hackathon Ecuador, hackathon Quito 2027, hackathon USFQ, becas tecnología Ecuador, prácticas en empresas de tecnología, hackathon para diseñadores e innovación tecnológica</i>. La investigación usa relevancia y volumen disponible; muchas búsquedas de nicho tienen menos de 100 búsquedas mensuales o un KD no reportado por Ahrefs.</p>
+
+<h3>Tabla de keywords y preguntas</h3>
+<div class="w"><table>
+<tr><th>Término o pregunta</th><th>Fuente</th><th>Volumen / KD</th><th>Intención</th><th>Persona</th><th>Etapa</th><th>Página</th></tr>
+<tr><td>hackathon Ecuador</td><td>Ahrefs · semilla</td><td>&lt;100 / N/A</td><td>Informativa</td><td>Ambas</td><td>Atracción</td><td>P1</td></tr>
+<tr><td>hackathon Ecuador 2026</td><td>Ahrefs</td><td>&lt;100 / N/A</td><td>Informativa</td><td>Ambas</td><td>Atracción</td><td>P1</td></tr>
+<tr><td>¿Qué es un hackathon y para qué sirve?</td><td>Answer The Public + E2</td><td>Relevancia alta</td><td>Informativa</td><td>Mateo</td><td>Atracción</td><td>P2</td></tr>
+<tr><td>hackathon de 32 horas</td><td>Enunciado + 2027</td><td>Relevancia alta</td><td>Informativa</td><td>Ambas</td><td>Atracción</td><td>P2</td></tr>
+<tr><td>eventos tecnológicos 2026</td><td>Ahrefs · E1</td><td>&lt;100 / N/A</td><td>Comparativa</td><td>Ambas</td><td>Atracción</td><td>P1</td></tr>
+<tr><td>¿Qué hackathons hay en Ecuador para estudiantes?</td><td>Consulta conversacional</td><td>Alta relevancia</td><td>Comparativa</td><td>Sofía</td><td>Interés</td><td>P3</td></tr>
+<tr><td>resultados Interact2Hack 2026</td><td>Informe de impacto</td><td>Marca: baja escala</td><td>Informativa</td><td>Ambas</td><td>Interés</td><td>P3</td></tr>
+<tr><td>prácticas en empresas de tecnología</td><td>Semilla</td><td>Alta relevancia</td><td>Informativa</td><td>Sofía</td><td>Interés</td><td>P3</td></tr>
+<tr><td>hackathon con retos de IA generativa</td><td>E1 + 2027</td><td>Alta relevancia</td><td>Informativa</td><td>Sofía</td><td>Interés</td><td>P4</td></tr>
+<tr><td>premios hackathon Ecuador</td><td>Semilla</td><td>Relevancia media</td><td>Informativa</td><td>Ambas</td><td>Interés</td><td>P4</td></tr>
+<tr><td>hackathon con mentores</td><td>E2 + 2027</td><td>Alta relevancia</td><td>Informativa</td><td>Mateo</td><td>Interés</td><td>P4</td></tr>
+<tr><td>hackathon pasantías Ecuador</td><td>E1 + consulta IA</td><td>Alta relevancia</td><td>Comparativa</td><td>Sofía</td><td>Interés</td><td>P4</td></tr>
+<tr><td>innovación tecnológica Ecuador</td><td>Ahrefs</td><td>No se encontraron  resultados</td><td>Informativa</td><td>Sofía</td><td>Interés</td><td>P4</ td></tr>
+<tr><td>¿Quién es dueño del código de un hackathon?</td><td>E3</td><td>Alta relevancia</td><td>Informativa</td><td>Ambas</td><td>Decisión</td><td>P6</td></tr>
+<tr><td>¿Qué llevar a un hackathon de 32 horas?</td><td>Answer The Public + E3</td><td>Relevancia media</td><td>Informativa</td><td>Ambas</td><td>Decisión</td><td>P6</td></tr>
+<tr><td>Inscripción Interact2Hack 2027</td><td>Marca</td><td>Baja escala / alta intención</td><td>De acción</td><td>Ambas</td><td>Acción</td><td>P7</td></tr>
+<tr><td>early bird Interact2Hack</td><td>Calendario 2027</td><td>Baja escala / alta intención</td><td>De acción</td><td>Ambas</td><td>Acción</td><td>P8</td></tr>
+<tr><td>fecha hackathon febrero 2027 Quito</td><td>Consulta conversacional</td><td>Alta relevancia</td><td>De acción</td><td>Ambas</td><td>Acción</td><td>P8</td></tr>
+</table></div>
+
+<h3>Clusters temáticos</h3>
+<div class="w"><table>
+<tr><th>Persona</th><th>Cluster</th><th>Necesidad</th><th>Keywords incluidas</th></tr>
+<tr><td>Sofía</td><td>Retos técnicos</td><td>Aprender tecnologías que le sirvan</td><td>retos de IA generativa, cloud Ecuador, qué hackathons hay para estudiantes</td></tr>
+<tr><td>Sofía</td><td>Empleo y pasantías</td><td>Entrevistas con empresas</td><td>pasantías, prácticas en empresas de tecnología, resultados 2026</td></tr>
+<tr><td>Sofía</td><td>Ir sin equipo</td><td>Llegar sola y salir con equipo</td><td>puedo ir sin equipo, cómo se arman los equipos</td></tr>
+<tr><td>Mateo</td><td>Mi rol sin programar</td><td>Saber qué aporta</td><td>necesito saber programar, qué hace un diseñador, hackathon para diseñadores</td></tr>
+<tr><td>Mateo</td><td>Portafolio y contactos</td><td>Caso de estudio y red</td><td>portafolio con caso de estudio real, hackathon con mentores</td></tr>
+<tr><td>Mateo</td><td>Primera vez</td><td>Saber qué esperar</td><td>qué es un hackathon, qué llevar, hackathon de 32 horas, propiedad del código</td></tr>
+</table></div>
+
+<h3>Mapa de contenido</h3>
+<div class="w"><table>
+<tr><th>Página</th><th>Etapa</th><th>Keyword principal</th><th>Preguntas que responde</th></tr>
+<tr><td>P1 Inicio</td><td>Atracción</td><td>hackathon Quito 2027</td><td>¿Qué es Interact2Hack? ¿Cuándo y dónde es?</td></tr>
+<tr><td>P2 ¿Qué es un hackathon?</td><td>Atracción</td><td>qué es un hackathon</td><td>¿Para qué sirve? ¿Cómo son 32 horas?</td></tr>
+<tr><td>P3 Edición 2026</td><td>Interés</td><td>resultados Interact2Hack 2026</td><td>¿Qué pasó el año pasado? ¿Quiénes participaron? ¿Qué oportunidades salieron?</td></tr>
+<tr><td>P4 Retos, premios y mentores</td><td>Interés</td><td>hackathon Ecuador premios</td><td>¿Qué retos hay? ¿Qué se gana? ¿Quién mentorea?</td></tr>
+<tr><td>P5 Para quién es</td><td>Decisión</td><td>necesito saber programar para participar</td><td>¿Qué rol tengo si diseño o hago negocios? ¿Hay lugar para mí?</td></tr>
+<tr><td>P6 Preguntas frecuentes</td><td>Decisión</td><td>puedo ir sin equipo a un hackathon</td><td>¿Cómo se arman equipos? ¿De quién es el código? ¿Qué llevar?</td></tr>
+<tr><td>P7 Inscripción</td><td>Acción</td><td>Inscripción Interact2Hack 2027</td><td>¿Cómo me inscribo? ¿Qué datos piden?</td></tr>
+<tr><td>P8 Calendario y early bird</td><td>Acción</td><td>early bird Interact2Hack</td><td>¿Cuándo cierra el early bird? ¿Cuáles son las fechas clave?</td></tr>
+</table></div>
+
+<h3>Línea base de visibilidad en IA</h3>
+<p>Se usaron cinco preguntas comparables en ChatGPT y Gemini. Las capturas adjuntas muestran que antes de publicar información optimizada, las respuestas podían omitir Interact2Hack o presentar fechas no oficiales. Esta es la línea base que debe repetirse al cierre del proyecto.</p>
+<div class="gallery">
+<figure class="evidence"><img src="assets/evidencia-01.png" alt="ChatGPT recomendando hackathons estudiantiles en Quito"><p><b>ChatGPT 1 · Hackathons en Quito:</b> la búsqueda muestra n8n Hackathon Quito, COMPUFEST y otros eventos, pero no una respuesta consistente sobre Interact2Hack.</p></figure>
+<figure class="evidence"><img src="assets/evidencia-02.png" alt="ChatGPT mostrando convocatorias estudiantiles 2026"><p><b>ChatGPT 2 · Convocatorias 2026:</b> evidencia sobre Hackathon EduTech, Thinking Days y Interact2Hack 2026.</p></figure>
+<figure class="evidence"><img src="assets/evidencia-03.png" alt="ChatGPT describiendo Interact2Hack"><p><b>ChatGPT 3 · ¿Qué es Interact2Hack?:</b> describe su organización, objetivos y formato de trabajo.</p></figure>
+<figure class="evidence"><img src="assets/evidencia-04.png" alt="ChatGPT mostrando formato y categorías de Interact2Hack"><p><b>ChatGPT 4 · Formato y categorías:</b> categorías de IA, aplicaciones, videojuegos y diseño UX/UI.</p></figure>
+<figure class="evidence"><img src="assets/evidencia-05.png" alt="ChatGPT consultado sobre la fecha 2027"><p><b>ChatGPT 5 · Fecha 2027:</b> reconoce que no existe una fecha oficial publicada y compara ediciones anteriores.</p></figure>
+<figure class="evidence"><img src="assets/evidencia-06.png" alt="ChatGPT verificando la fecha 2027"><p><b>ChatGPT 6 · Verificación de fecha:</b> confirma 2027 como «por anunciar» y recomienda consultar canales oficiales.</p></figure>
+<figure class="evidence"><img src="assets/evidencia-07.png" alt="Pregunta a Gemini sobre participar sin programar"><p><b>Gemini 1 · Diseñador sin programación:</b> explica los roles de investigación, UX, arquitectura de interacción y pitch.</p></figure>
+<figure class="evidence"><img src="assets/evidencia-08.png" alt="Respuesta de Gemini sobre diseñadores en hackathons"><p><b>Gemini 2 · Roles de diseño:</b> identifica definición de producto, prototipado rápido, identidad visual y categorías de diseño.</p></figure>
+<figure class="evidence"><img src="assets/evidencia-09.png" alt="Consulta a Gemini sobre hackathons para conseguir pasantías"><p><b>Gemini 3 · Pasantías y empleo:</b> identifica eventos o retos con vínculos directos a reclutamiento y mentoría empresarial.</p></figure>
+<figure class="evidence"><img src="assets/evidencia-10.png" alt="Respuesta de Gemini recomendando Interact2Hack para empleo"><p><b>Gemini 4 · Recomendación profesional:</b> Interact2Hack aparece como opción para diseñadores, desarrolladores y perfiles híbridos.</p></figure>
+<figure class="evidence"><img src="assets/evidencia-20.png" alt="ChatGPT explicando el rol de diseño UX/UI"><p><b>ChatGPT 7 · Diseñador sin programación:</b> explica investigación, UX, arquitectura, prototipado, identidad visual y pitch.</p></figure>
+<figure class="evidence"><img src="assets/evidencia-21.png" alt="ChatGPT recomendando hackathons que ayudan con pasantías"><p><b>ChatGPT 8 · Pasantías y empleo:</b> recomienda Interact2Hack y explica la diferencia entre premios y acceso a empresas.</p></figure>
+<figure class="evidence"><img src="assets/evidencia-17.png" alt="Gemini respondiendo si hay hackathons estudiantiles en Quito"><p><b>Gemini 5 · Hackathons en Quito:</b> recomienda Hackathon EduTech, Thinking Days e Interact2Hack 2026.</p></figure>
+<figure class="evidence"><img src="assets/evidencia-18.png" alt="Gemini describiendo qué es Interact2Hack"><p><b>Gemini 6 · ¿Qué es Interact2Hack?:</b> describe el hackathon presencial, las 48 horas de trabajo (dato incorrecto: el evento dura 32 horas) y las categorías de retos.</p></figure>
+<figure class="evidence"><img src="assets/evidencia-19.png" alt="Gemini respondiendo cuándo será Interact2Hack en 2027"><p><b>Gemini 7 · Fecha 2027:</b> informa que no había una fecha oficial publicada y recomienda revisar canales universitarios.</p></figure>
+<figure class="evidence"><img src="assets/evidencia-11.png" alt="Google Trends de hackathon"><p><b>Trends · «hackathon»:</b> intereses históricos con picos; el gráfico permite comparar regiones y períodos.</p></figure>
+<figure class="evidence"><img src="assets/evidencia-12.png" alt="Google Trends de programación"><p><b>Trends · «programación»:</b> demanda sostenida y picos históricos en Ecuador.</p></figure>
+<figure class="evidence"><img src="assets/evidencia-13.png" alt="Keyword ideas de Ahrefs para hackathon Ecuador"><p><b>Ahrefs · «hackathon Ecuador»:</b> volumen menor a 100 y dificultad no disponible (N/A).</p></figure>
+<figure class="evidence"><img src="assets/evidencia-14.png" alt="Ideas de keywords para innovación tecnológica"><p><b>Ahrefs · «innovación tecnológica»:</b> fuente para desarrollar términos relacionados y temáticos.</p></figure>
+<figure class="evidence"><img src="assets/evidencia-15.png" alt="Keyword ideas de eventos tecnológicos"><p><b>Ahrefs · «eventos tecnológicos»:</b> keywords de baja escala útiles para long tail.</p></figure>
+<figure class="evidence"><img src="assets/evidencia-16.png" alt="Mapa radial de temas para hackathons"><p><b>Clusters · Answer the Public:</b> relaciones entre hackathon, buscadores, inteligencia artificial, redes sociales y empleo.</p></figure>
+</div>
+<div class="w"><table>
+<tr><th>Pregunta</th><th>Asistente</th><th>¿Aparece?</th><th>¿Datos correctos?</th><th>Fuentes citadas</th><th>Captura</th></tr>
+<tr><td rowspan="2">¿Hay hackathons para estudiantes en Quito este año?</td><td>ChatGPT</td><td>Parcial: nombra varios eventos; no presenta Interact2Hack como resultado principal</td><td>Parcialmente. Describe n8n Hackathon Quito, COMPUFEST y Hackathon EduTech, sin confirmar una programación completa de 2027</td><td>Convocatorias visibles; sin fuente oficial completa en la captura</td><td><a href="assets/evidencia-01.png">Evidencia 01</a></td></tr>
+<tr><td>Gemini</td><td>Sí. Menciona Hackathon EduTech, Thinking Days e Interact2Hack 2026 como oportunidades estudiantiles en Quito</td><td>Parcialmente: los datos citados corresponden a 2026, no a convocatorias oficiales de 2027. Interact2Hack se describe como realizado del 17 al 19 de abril de 2026 en Cumbayá</td><td>Convocatorias mencionadas: Eight Academy, QuitoPia La Y / EPMHV y Universidad San Francisco de Quito</td><td><a href="assets/evidencia-17.png">Evidencia 17</a></td></tr>
+<tr><td rowspan="2">¿Qué es Interact2Hack?</td><td>ChatGPT</td><td>Sí. Identifica Interact2Hack y describe el evento</td><td>Parcial. Coincide con USFQ, DMI, tecnología, prototipos y formato de fin de semana; no aparece la duración oficial de 32 horas en el texto visible</td><td>Cita el nombre del evento y el contexto de «interact2hack.com»</td><td><a href="assets/evidencia-03.png">Evidencia 03</a></td></tr>
+<tr><td>Gemini</td><td>Sí. Describe Interact2Hack como un hackathon estudiantil organizado en Quito</td><td>Parcialmente correcto: coincide con la organización por USFQ y DMI y con el formato presencial, pero dice aproximadamente 48 horas y la duración oficial es de 32 horas (línea base corregida), los retos y las categorías IA, aplicaciones, videojuegos y diseño UX/UI</td><td>Menciona USFQ, DMI, NESTLab y el sitio de Interact2Hack</td><td><a href="assets/evidencia-18.png">Evidencia 18</a></td></tr>
+<tr><td rowspan="2">¿Cuándo es el hackathon de la USFQ en 2027?</td><td>ChatGPT</td><td>No: indica que no hay una fecha oficial publicada</td><td>Correcto al momento de la consulta. Compara fechas de 2025 y 2026 y marca 2027 como pendiente</td><td>No cita una fuente oficial verificable en la captura</td><td><a href="assets/evidencia-05.png">Evidencia 05</a></td></tr>
+<tr><td>Gemini</td><td>No: indica que no existía una fecha oficial anunciada para 2027</td><td>Correcto al momento de la consulta. Compara 2025 y 2026, usa las fechas de abril de 2026 y recomienda verificar canales oficiales</td><td>No incluye una cita oficial verificable dentro de la captura</td><td><a href="assets/evidencia-19.png">Evidencia 19</a></td></tr>
+<tr><td rowspan="2">Soy diseñador UX/UI y nunca fui a un hackathon. ¿Puedo participar sin programar?</td><td>ChatGPT</td><td>Sí. Explica que los perfiles de diseño aportan al equipo y no necesitan programar</td><td>Correcto como información general: investigación, UX, wireframes, prototipos, identidad visual y pitch</td><td>Criterios generales de diseño; no confirma las reglas oficiales de Interact2Hack</td><td><a href="assets/evidencia-20.png">Evidencia 20</a></td></tr>
+<tr><td>Gemini</td><td>Sí. Explica que el diseño aporta a equipos multidisciplinarios</td><td>Correcto como información general: investigación, UX, wireframes, prototipos, identidad visual y pitch</td><td>Criterios generales de diseño; no confirma las reglas oficiales de Interact2Hack</td><td><a href="assets/evidencia-07.png">Evidencia 07</a>; <a href="assets/evidencia-08.png">Evidencia 08</a></td></tr>
+<tr><td rowspan="2">¿Qué hackathons de Ecuador ayudan a conseguir pasantías en tecnología?</td><td>ChatGPT</td><td>Sí. Recomienda Interact2Hack como la opción con más conexión profesional</td><td>Parcial: confirma acceso a mentores y reclutadores, pero no garantiza pasantías ni contratación</td><td>Presentación de Interact2Hack y criterios generales sobre reclutamiento tecnológico</td><td><a href="assets/evidencia-21.png">Evidencia 21</a></td></tr>
+<tr><td>Gemini</td><td>Sí. Recomienda Interact2Hack junto con otros eventos y oportunidades</td><td>Parcial: hay conexión con empresas y reclutamiento, pero la captura no garantiza pasantía o contratación</td><td>USFQ / Interact2Hack y referencias visibles a reclutamiento tecnológico</td><td><a href="assets/evidencia-09.png">Evidencia 09</a>; <a href="assets/evidencia-10.png">Evidencia 10</a></td></tr>
+</table></div>
+</section>
+
+<section id="kpis">
+<h2>4. Plan de KPIs</h2>
+<p>Plan validado contra datos públicos disponibles: la edición 2026 reunió 247 participantes y 55 soluciones. Como no existen datos históricos de conversión web, CRM ni tráfico para usar como línea base, las metas se presentan como objetivos iniciales de campaña y deben confirmarse con NESTLab al activar GA4 y Brevo.</p>
+<div class="w"><table>
+<tr><th>Objetivo</th><th>KPI</th><th>Meta</th><th>Fuente</th><th>Frecuencia</th><th>Decisión si no se cumple</th></tr>
+<tr><td>Aumentar la adquisición (K1)</td><td>Usuarios nuevos atribuidos por canal y 247 asistentes como referencia mínima de escala.</td><td>2.000 usuarios nuevos del 1 de diciembre al 20 de enero. Meta ambiciosa basada en contenidos de tres redes, no en datos históricos web.</td><td>GA4 y parámetros UTM</td><td>Semanal</td><td>Si el resultado queda 20 % debajo, reasignar contenido y pauta al canal con mejor costo por usuario objetivo.</td></tr>
+<tr><td>Convertir interés en inscripción (K2)</td><td>Inscripciones completas sobre sesiones únicas de la página P7.</td><td>6 % durante early bird y 4 % durante inscripción general. Se validará después de 500 sesiones únicas.</td><td>GA4, formulario y Brevo</td><td>Semanal</td><td>Si no se alcanza 4 %, simplificar el formulario, mostrar cupos reales y resolver «no sé programar» y «sin equipo» arriba del botón.</td></tr>
+<tr><td>Activar CRM por perfil (K3)</td><td>Tasa de clic de correos segmentados (KPI principal); la apertura es solo apoyo; distribución Sofía / Mateo.</td><td>7 % de clic en cada segmento (prioridad) y 35 % de apertura como referencia, con 150 contactos por segmento como mínimo confiable.</td><td>Brevo</td><td>Después de cada envío</td><td>Si una persona queda 2 puntos debajo, cambiar asunto, llamada a la acción y evidencia técnica o de primerizo.</td></tr>
+<tr><td>Visibilidad en buscadores, SEO (K4)</td><td>Posición orgánica de «hackathon Quito 2027».</td><td>Top 10 al 20 de enero.</td><td>Search Console y búsquedas manuales</td><td>Quincenal</td><td>Reforzar título, h1 y enlaces internos desde P1, P2 y P6.</td></tr>
+<tr><td>Visibilidad en IA, GEO y AEO (K7)</td><td>Respuestas correctas de ChatGPT y Gemini al repetir las 5 preguntas de la línea base.</td><td>4 de 10 respuestas con datos correctos (32 horas, 19 al 21 de febrero de 2027).</td><td>Repetición manual de la línea base</td><td>Quincenal</td><td>Publicar datos estructurados, respuestas directas y fechas verificadas escritas igual en todo el sitio.</td></tr>
+<tr><td>Convertir inscritos en asistencia (K5)</td><td>Participantes que hacen check-in sobre inscritos registrados.</td><td>75 % de asistencia efectiva. Meta basada en una campaña con secuencia previa y referencia de 247 participantes en 2026.</td><td>Brevo y registro presencial</td><td>Desde el 21 de enero y diariamente en febrero</td><td>Si la asistencia baja de 75 %, activar recordatorios, checklist y llamados a participantes sin equipo.</td></tr>
+<tr><td>Generar comunidad posterior (K6)</td><td>Asistentes que responden encuesta y aceptan la lista Alumni 2027.</td><td>50 % de los asistentes a los 14 días. Conservadora frente a 91 % de sentimiento positivo registrado en 2026.</td><td>Brevo y encuesta</td><td>Una vez a los 3 y 14 días</td><td>Si no alcanza 50 %, ofrecer una guía de portafolio, galería de proyectos y acceso a la comunidad de mentores.</td></tr>
+</table></div>
+</section>
+</body>
+</html>
