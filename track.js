@@ -1,0 +1,1 @@
+document.addEventListener('click',function(e){var a=e.target.closest('[data-cta]');if(a&&window.gtag){gtag('event','cta_click',{cta:a.getAttribute('data-cta'),pagina:location.pathname.split('/').pop()})}});

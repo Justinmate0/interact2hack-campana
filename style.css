@@ -11,3 +11,4 @@ h2{font:900 30px/1 Impact,'Arial Narrow',sans-serif;text-transform:uppercase;col
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
 label{display:block;margin:12px 0 4px}input[type=text],input[type=email]{width:100%;padding:12px;font-size:17px;background:#fff;color:#000;border:2px solid var(--p)}
 footer{border-top:1px solid rgba(255,255,255,.2);color:var(--m);font-size:14px}.step{color:var(--m);font-size:14px;text-transform:uppercase;letter-spacing:.1em}
+.skip{position:absolute;left:-999px;top:0;background:var(--l);color:var(--ink);padding:10px 16px;z-index:10}.skip:focus{left:8px;top:8px}
