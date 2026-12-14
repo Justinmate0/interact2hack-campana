@@ -25,6 +25,11 @@ ts.forEach(function(t,i){t.addEventListener('click',function(){go(i)});t.addEven
 if(!rm)f.querySelector('.f3d').addEventListener('pointermove',function(e){var r=this.getBoundingClientRect();stk.style.setProperty('--fz',(-24+((e.clientX-r.left)/r.width-.5)*50)+'deg');stk.style.setProperty('--fx',(58+((e.clientY-r.top)/r.height-.5)*-24)+'deg')})});
 // journey
 var jb=[].slice.call(d.querySelectorAll('[data-j]'));jb.forEach(function(b){b.addEventListener('click',function(){jb.forEach(function(x){var on=x===b;x.classList.toggle('on',on);x.setAttribute('aria-selected',on)});d.querySelectorAll('.jt').forEach(function(t){t.hidden=t.dataset.k!==b.dataset.j})})});
+// journey: arrastrar con mouse y flechas
+d.querySelectorAll('.jt').forEach(function(t){var sx,sl,mv=0,dn=0;t.addEventListener('pointerdown',function(e){if(e.pointerType!=='mouse')return;dn=1;mv=0;sx=e.clientX;sl=t.scrollLeft});
+addEventListener('pointermove',function(e){if(!dn)return;var dx=e.clientX-sx;if(Math.abs(dx)>4){mv=1;t.classList.add('drag')}if(mv)t.scrollLeft=sl-dx});
+addEventListener('pointerup',function(){if(!dn)return;dn=0;t.classList.remove('drag')})});
+d.querySelectorAll('.jb').forEach(function(b){b.addEventListener('click',function(){var t=d.querySelector('.jt:not([hidden])');if(t)t.scrollBy({left:+b.dataset.jd*(t.firstElementChild.offsetWidth+16),behavior:rm?'auto':'smooth'})})});
 // keywords
 var fs={p:'Todas',e:'Todas'},rows=[].slice.call(d.querySelectorAll('#kwt tbody tr')),kc=d.getElementById('kwc');
 function filt(){var n=0;rows.forEach(function(r){var ok=(fs.p==='Todas'||r.dataset.p===fs.p||r.dataset.p==='Ambas')&&(fs.e==='Todas'||r.dataset.e===fs.e);r.hidden=!ok;if(ok)n++});kc.textContent='Mostrando '+n+' de '+rows.length+' términos (incluye los de ambas personas).'}
