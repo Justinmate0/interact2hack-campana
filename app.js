@@ -51,3 +51,5 @@ function setF(k){if(fr.dataset.cur===k)return;fr.dataset.cur=k;fr.src=fr.dataset
 function loadForm(){setF(fr.dataset.cur||'sofia')}sw.forEach(function(b){b.addEventListener('click',function(){setF(b.dataset.f)})});
 act(fromHash(),{push:false,noscroll:true,force:true});
 })();
+
+(function(){var d=document,sw=[].slice.call(d.querySelectorAll('[data-tp]')),gs=[].slice.call(d.querySelectorAll('.tpg'));sw.forEach(function(b){b.addEventListener('click',function(){sw.forEach(function(x){var o=x===b;x.classList.toggle('on',o);x.setAttribute('aria-selected',o)});gs.forEach(function(g){g.hidden=g.dataset.tpg!==b.dataset.tp})})});[].slice.call(d.querySelectorAll('.tpb')).forEach(function(b){b.addEventListener('click',function(){var g=b.closest('.tpg');[].slice.call(g.querySelectorAll('.tpb')).forEach(function(x){var o=x===b;x.classList.toggle('on',o);x.setAttribute('aria-pressed',o)});[].slice.call(g.querySelectorAll('.tpv')).forEach(function(v){v.hidden=v.dataset.tpv!==b.dataset.tpi})})})})();
